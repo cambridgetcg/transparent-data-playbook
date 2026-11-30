@@ -101,7 +101,6 @@ const shortVersion = [
   `**The hard lines.** ${s.hard_lines} If a task would cross one, stop and tell the person you work for, who cannot lift it.`,
   `**${NUMBERS[data.gates.length] ?? data.gates.length} steps,** per source:`.replace(/^\*\*[a-z]/, m => m.toUpperCase()),
   ...data.gates.map((g, i) => `${g.number}. **${g.title}${/[.?!]$/.test(g.title) ? '' : '.'}** ${s.steps[i] ?? ''}`),
-  'It is not legal advice; passing its checks is not permission.',
 ].join(' ');
 if (pb.match(/^## .+$/m)?.[0] !== '## The short version') problems.push('PLAYBOOK.md does not open with "## The short version"');
 if (!flat(pb).includes(shortVersion)) problems.push(`PLAYBOOK.md's short version is not what summary generates:\n  ${shortVersion}`);
@@ -112,7 +111,7 @@ if (shortWords > 200) problems.push(`the short version is ${shortWords} words; k
 const out = [
   '# Transparent Data Playbook: checklist',
   '',
-  `A self-audit for collecting public information with consent and care. Version ${data.version}, generated from [\`playbook.json\`](playbook.json) by \`tools/check.mjs\`; the reasons are in [\`PLAYBOOK.md\`](PLAYBOOK.md). It is not legal advice and it grants no permission: only the source can do that.`,
+  `A self-audit for collecting public information with consent and care. Version ${data.version}, generated from [\`playbook.json\`](playbook.json) by \`tools/check.mjs\`; the reasons are in [\`PLAYBOOK.md\`](PLAYBOOK.md).`,
   '',
   `${RERUN} **Must** items stop the work they guard: checks about permission pass only on facts, and checks about what you build pass on a written design before you build, and only on the built system, verified, before anything is switched on. *Should* items that fail get a written reason. Tick only what you have evidence for; unknown is not a pass.`,
   '',
