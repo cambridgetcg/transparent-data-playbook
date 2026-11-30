@@ -69,4 +69,4 @@ people's personal data.
 - Never add a way around a block, a way to collect personal data about people, credentials,
   personal data, or the contents of private agreements.
 
-The checklist is a self-audit, not legal advice, and passing it is not permission.
+Passing the checklist is not a grant from the source.
