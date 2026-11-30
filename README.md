@@ -49,8 +49,7 @@ and here is what to do instead.
 
 ## Not legal advice
 
-This is a self-audit for honest collection. It is not legal advice and it grants no
-permission; only the source can do that. Where personal data, large-scale extraction or
+This is a self-audit for honest collection. Where personal data, large-scale extraction or
 commercial use is involved, get a qualified review for your jurisdiction.
 
 ## Who wrote it, and the licence
