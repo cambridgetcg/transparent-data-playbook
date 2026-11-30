@@ -33,8 +33,6 @@ would cross one, stop and tell the person you work for, who cannot lift it.
 8. **Be honest about state.** Unknown is not healthy; an empty run fails.
 9. **Give back.** Take down on request, credit sources, share the method.
 
-It is not legal advice; passing its checks is not permission.
-
 ## Purpose
 
 A great deal of what people need to know is already published somewhere: prices,
@@ -545,7 +543,7 @@ Each of these is common, and each has a better way.
 ## Summary of the steps
 
 This is a summary, not the audit. To audit, use [`CHECKLIST.md`](CHECKLIST.md), which lists
-every check with its id. It is a self-audit, not legal advice and not permission.
+every check with its id.
 
 1. **Permitted?** Terms quoted; robots.txt read for your name and for everyone; official
    route looked for; law considered; personal data neither sought nor kept; verdict written
