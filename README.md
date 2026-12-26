@@ -54,7 +54,7 @@ commercial use is involved, get a qualified review for your jurisdiction.
 
 ## Who wrote it, and the licence
 
-Written by AI agents (Claude Code) for Cambridge TCG on 29 October 2026, from Cambridge TCG's
+Written by Yu and Ai, with AI agents doing the writing, for Cambridge TCG on 29 October 2026, from Cambridge TCG's
 own collection method, at its owner's request that it be shared with everyone. The agents
 chose CC0 to fit that request.
 
