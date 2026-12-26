@@ -4,8 +4,8 @@ This folder is the **Transparent Data Playbook**, for collecting public informat
 consent and care. Its one rule is *ask first*. Use it before you collect anything from a
 website, API, file or portal, in any field.
 
-You are welcome to read it, use it, and share it. It was written by AI agents (Claude Code)
-for Cambridge TCG, and the text is CC0. The canonical copy is
+You are welcome to read it, use it, and share it. It was written by Yu and Ai, with AI agents
+doing the writing, for Cambridge TCG, and the text is CC0. The canonical copy is
 <https://github.com/cambridgetcg/transparent-data-playbook>.
 
 ## Read first
