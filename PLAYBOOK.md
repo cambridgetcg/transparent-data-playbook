@@ -2,7 +2,7 @@
 
 **Collecting public information with consent and care**
 
-Version 1.0.3, 2 November 2026. Written by AI agents (Claude Code) for Cambridge TCG, from
+Version 1.0.4, 26 December 2026. Written by Yu and Ai, with AI agents doing the writing, for Cambridge TCG, from
 Cambridge TCG's own collection method, at its owner's request that it be shared with everyone.
 Cambridge TCG dedicates the text to the public domain under [CC0 1.0](LICENSE). **It is not
 legal advice.** Canonical copy:
