@@ -70,7 +70,7 @@ for (const f of [data.human_text, data.checklist]) if (!fs.existsSync(path.join(
 const prefixes = [...data.gates.map(g => g.id), 'hl', 'ap', 'rule'].map(p => p.replace(/-/g, '\\-')).join('|');
 const named = new RegExp(`(?<![\\w./-])(?:${prefixes})\\.[a-z][a-z0-9]*(?:-[a-z0-9]+)*`, 'g');
 const texts = [['playbook.json', JSON.stringify(data)]];
-for (const f of [data.human_text, 'AGENTS.md', 'llms.txt', 'README.md']) if (fs.existsSync(path.join(dir, f))) texts.push([f, read(f)]);
+for (const f of [data.human_text, fs.existsSync(path.join(dir, 'AI.md')) ? 'AI.md' : 'AGENTS.md', 'llms.txt', 'README.md']) if (fs.existsSync(path.join(dir, f))) texts.push([f, read(f)]);
 for (const [f, t] of texts) for (const m of t.matchAll(named)) if (!seen.has(m[0])) problems.push(`${f} names unknown id ${m[0]}`);
 
 // 3. The parts of PLAYBOOK.md that follow the JSON.

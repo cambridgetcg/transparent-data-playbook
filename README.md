@@ -29,7 +29,7 @@ background.
 | [`CHECKLIST.md`](CHECKLIST.md) | One page of tick boxes, grouped by step, for a self-audit. |
 | [`playbook.json`](playbook.json) | The same content for machines: stable ids for every step, check and anti-pattern. |
 | [`playbook.schema.json`](playbook.schema.json) | The JSON Schema (draft 2020-12) that `playbook.json` validates against. |
-| [`AGENTS.md`](AGENTS.md), [`llms.txt`](llms.txt) | Short entry points for AI agents. |
+| [`AI.md`](AI.md), [`llms.txt`](llms.txt) | Short entry points for AI agents. |
 | [`tools/check.mjs`](tools/check.mjs) | Checks `playbook.json` and generates `CHECKLIST.md` from it. |
 | [`LICENSE`](LICENSE) | The CC0 1.0 Universal legal code. |
 
