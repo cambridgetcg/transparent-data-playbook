@@ -14,7 +14,7 @@ Hard lines, which are not trade-offs. Ask first: if permission is unclear, ask t
 
 - [playbook.schema.json](playbook.schema.json): JSON Schema (draft 2020-12) for playbook.json.
 - [tools/check.mjs](tools/check.mjs): checks playbook.json and regenerates CHECKLIST.md from it.
-- [AGENTS.md](AGENTS.md): short guidance for agents, including how to change these files.
+- [AI.md](AI.md): short guidance for agents, including how to change these files.
 - [README.md](README.md): what this is, who wrote it, the licence and how to contribute.
 - [LICENSE](LICENSE): CC0 1.0 Universal.
 - [Canonical repository](https://github.com/cambridgetcg/transparent-data-playbook): where issues and pull requests go.
