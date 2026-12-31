@@ -82,3 +82,7 @@ different check. Bump the version as the schema's `version` field describes, run
 
 Where it lives: <https://github.com/cambridgetcg/transparent-data-playbook>
 (`canonical_url` in `playbook.json`). Open issues and pull requests there.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
